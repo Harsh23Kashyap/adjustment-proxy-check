@@ -1,0 +1,91 @@
+{
+ "paper": {
+  "title": "Computational Identifiability",
+  "version": "arXiv 2606.19361v1",
+  "url": "https://arxiv.org/abs/2606.19361",
+  "pdf_sha256": "ab5d24ca6497bc78fb33dac9d1aa4c09c5b32e60bdabefd4bb325c1897b4509f"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "3 Computational identifiability (definitions, 3.1 meta-learning, 3.2 posterior estimates, Algorithm 1)",
+  "4 Experiments (opening)",
+  "4.1 Optimal adjustment set selection",
+  "Table 1",
+  "Figure 2",
+  "5 Conclusion and future work",
+  "Appendix B Experiment details (Table 2)",
+  "Appendix C Per-dataset estimation methods (text)"
+ ],
+ "pages_total": 16,
+ "pages_read": 10,
+ "pages_skimmed": 6,
+ "pages_read_list": [
+  1,
+  2,
+  4,
+  5,
+  6,
+  7,
+  8,
+  11,
+  15,
+  16
+ ],
+ "pages_skimmed_list": [
+  3,
+  9,
+  10,
+  12,
+  13,
+  14
+ ],
+ "figures_total": 7,
+ "figures_inspected": [
+  "Figure 2 (page 8, rendered as an image)",
+  "Table 1 (page 8, rendered as an image and read in LaTeX)",
+  "Table 2 (Appendix B, LaTeX)"
+ ],
+ "code": {
+  "repo": "https://github.com/lbynum/metadentify",
+  "commit": "01ad90548ce573f8c985c5dc53aa283a3fc89f0d",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "experiments/paper/adjustment.py",
+    "lines": 184
+   },
+   {
+    "path": "src/metadentify/args.py",
+    "lines": 59
+   },
+   {
+    "path": "experiments/paper/PAPER.md",
+    "lines": 40
+   },
+   {
+    "path": "README.md",
+    "lines": 200
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "experiments/paper/linear.py, transportability.py, counterfactual.py",
+   "reason": "not on the Table 1 code path"
+  },
+  {
+   "path": "src/metadentify/sbatch.py, launch_sweep.py",
+   "reason": "SLURM and sweep launchers, not needed for local runs"
+  }
+ ],
+ "open_questions": [
+  "train.py, mixture.py, modules.py and queries.py are on the Table 1 path and not yet read; read them in the design stage.",
+  "run_experiment.py was only scanned for imports and the wandb disabled branch.",
+  "Table 1 gives no seed count or spread; is the 0.0019 RMSE gap in the Bernoulli row larger than seed noise?",
+  "How --online_data and --total_steps define an epoch for the 500-epoch online setting in Table 2.",
+  "Table 1 RMSE: raw or normalized scale? args.py defaults val_metrics_normalized to True.",
+  "CPU runtime per run is unmeasured."
+ ]
+}

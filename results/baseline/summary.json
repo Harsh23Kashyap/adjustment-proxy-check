@@ -1,0 +1,20 @@
+{
+ "scale": {
+  "num_train_tasks": 2000,
+  "num_val_tasks": 200,
+  "num_test_tasks": 500,
+  "max_epochs": 20,
+  "num_query_points": 30,
+  "embed_dim": 128,
+  "num_layers": 2,
+  "num_tau_samples": 32,
+  "dataset_size": 1000,
+  "num_datagen_workers": 6,
+  "patience": 30
+ },
+ "test_rmse": {
+  "none": 0.12342891842126846,
+  "z1": 0.09296650439500809,
+  "both": 0.14545996487140656
+ }
+}

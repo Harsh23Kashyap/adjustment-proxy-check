@@ -1,0 +1,16 @@
+{"cell": "proxy-z1-r1", "returncode": 0, "seconds": 598.592}
+{"cell": "proxy-both-r1", "returncode": 0, "seconds": 196.094}
+{"cell": "noproxy-z1-r1", "returncode": 0, "seconds": 197.911}
+{"cell": "noproxy-both-r1", "returncode": 0, "seconds": 448.41}
+{"cell": "proxy-z1-r2", "returncode": 0, "seconds": 702.417}
+{"cell": "proxy-both-r2", "returncode": 0, "seconds": 215.925}
+{"cell": "noproxy-z1-r2", "returncode": 0, "seconds": 216.706}
+{"cell": "noproxy-both-r2", "returncode": 0, "seconds": 208.179}
+{"cell": "proxy-z1-r3", "returncode": 0, "seconds": 228.905}
+{"cell": "proxy-both-r3", "returncode": 0, "seconds": 183.167}
+{"cell": "noproxy-z1-r3", "returncode": 0, "seconds": 199.939}
+{"cell": "noproxy-both-r3", "returncode": 0, "seconds": 216.482}
+{"cell": "proxy-z1-r4", "returncode": 0, "seconds": 175.638}
+{"cell": "proxy-both-r4", "returncode": 0, "seconds": 178.089}
+{"cell": "noproxy-z1-r4", "returncode": 0, "seconds": 173.942}
+{"cell": "noproxy-both-r4", "returncode": 0, "seconds": 190.194}

@@ -1,0 +1,28 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/run_protocol.py",
+ "started": "2026-12-05T17:33:11+0530",
+ "finished": "2026-12-05T19:02:55+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/protocol/analysis.json",
+  "results/protocol/progress.jsonl",
+  "results/protocol/noproxy-both-r1.json",
+  "results/protocol/noproxy-both-r2.json",
+  "results/protocol/noproxy-both-r3.json",
+  "results/protocol/noproxy-both-r4.json",
+  "results/protocol/noproxy-z1-r1.json",
+  "results/protocol/noproxy-z1-r2.json",
+  "results/protocol/noproxy-z1-r3.json",
+  "results/protocol/noproxy-z1-r4.json",
+  "results/protocol/proxy-both-r1.json",
+  "results/protocol/proxy-both-r2.json",
+  "results/protocol/proxy-both-r3.json",
+  "results/protocol/proxy-both-r4.json",
+  "results/protocol/proxy-z1-r1.json",
+  "results/protocol/proxy-z1-r2.json",
+  "results/protocol/proxy-z1-r3.json",
+  "results/protocol/proxy-z1-r4.json"
+ ],
+ "receipts": 16
+}

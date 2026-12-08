@@ -1,0 +1,381 @@
+{
+ "validator": "validate/validate_protocol.py",
+ "inputs": {
+  "results/protocol/analysis.json": "89a47aec18115687d52ab6e7ac805f4f3124638065c6bcb8cd062a475cd9d4df",
+  "results/protocol/noproxy-both-r1.json": "aa2eab33984729ed9f2de5e22def81cf1d75c4bd720030a2546b93544471a9a7",
+  "results/protocol/noproxy-both-r2.json": "64b241bac50c0560ace15d487d235c988089d8e7515fcdfc382c1c9e466bd4ac",
+  "results/protocol/noproxy-both-r3.json": "f865f406a8a0434affe9d41b10220f1dd06c5602f49564f6161aa823fc4e5f8d",
+  "results/protocol/noproxy-both-r4.json": "9c6922d1b2f4a2428acdbedd02fc77b9929898b87f384057cf91073d0811f1db",
+  "results/protocol/noproxy-z1-r1.json": "8b0844fe09f8f54c998e2a6eaf11c6b0ae66bb27d7b5a5ebf06d2e255c13646d",
+  "results/protocol/noproxy-z1-r2.json": "f360b357c905394110ca2ec3c8554bdfe97ff2e1b20debd1a3f5ef250950146f",
+  "results/protocol/noproxy-z1-r3.json": "6a2454e5b9670896fbbbb4b08534877cc4dd1dcf39eaa7c0e4a1a8d38a1b45f0",
+  "results/protocol/noproxy-z1-r4.json": "a10bdad9e40a1f6f8d90989718a1d514f937cac110a583522a4a2ed42bef366e",
+  "results/protocol/proxy-both-r1.json": "c3ae67f8b7d4d6dc713a4f7c794c0a438116ef6f6e0c480c9f2a1bcdcfc9bde2",
+  "results/protocol/proxy-both-r2.json": "9377b1e5a8ed594f9103c5733b56d30885c13ca4aab07b3cf3128ae40da7d7a3",
+  "results/protocol/proxy-both-r3.json": "31c0a773b0b63407047ddf724a3eecbb13b0d3ba08d1f9e9453dfff990d0c15e",
+  "results/protocol/proxy-both-r4.json": "e4dad2e262daa5cd8ac3e51aaf8b4be52370827d1848f7b82e184e060f674be2",
+  "results/protocol/proxy-z1-r1.json": "4de3761e96df7c7b1524228932584fcf4e7a306676157bdebc48ce3e1e3158a6",
+  "results/protocol/proxy-z1-r2.json": "f0c43da0908741287bdc72c1dbcd7d324ae31b3267266b31d9aec7b88204d6e1",
+  "results/protocol/proxy-z1-r3.json": "f788f0983bf71de83b0ea132297ad2d4125fcb052e9c0c8d21d961b624f1cc93",
+  "results/protocol/proxy-z1-r4.json": "65ac961d7b2ea0b6ed6a4f8d3d0568d4c96cead44792ac95b794d473fe248fa3",
+  "results/protocol/receipts/noproxy-both-r1.json.gz": "bd7316cbd48333803300edcf7698839266d6153280fea1e5f5285fcca459c18b",
+  "results/protocol/receipts/noproxy-both-r2.json.gz": "1f110b0830fa0e51a3bb93e39f0aa69c582c653c43b3f725ebba14b5fbd64d9d",
+  "results/protocol/receipts/noproxy-both-r3.json.gz": "dac5991307a43efa92db270568490b5177c2740b674c5b05e6618cbf163bbf2b",
+  "results/protocol/receipts/noproxy-both-r4.json.gz": "bc14e19d80ea191b0381d9d9f0ebbdea6d23e0009efd3ddc844c36d0bbda84e6",
+  "results/protocol/receipts/noproxy-z1-r1.json.gz": "e7b17ec6d47014ac3d0a2845f9aec7785792be0474ce2b6676c87e892c9dd9e1",
+  "results/protocol/receipts/noproxy-z1-r2.json.gz": "91a8277766c03ce50998d1b75ae68c0a9436f37ac4965316a8d0db5793634c60",
+  "results/protocol/receipts/noproxy-z1-r3.json.gz": "b1c7d4e06319140af0d9a4741ff595ec2c4f5fa14bdd5ad560fb83fb2c8eb8d6",
+  "results/protocol/receipts/noproxy-z1-r4.json.gz": "e0810a547c8c3b4bc67f8a4876da64dd46061758cadd6f723131043be4b68013",
+  "results/protocol/receipts/proxy-both-r1.json.gz": "b947ef2ab0ae3e59fafff4779d096b3e24c89694f91a1c4a028eab5015141211",
+  "results/protocol/receipts/proxy-both-r2.json.gz": "728f3769641d11973a70fc76cdc71d6bdbcfc4f733ba400d81357307154c59d9",
+  "results/protocol/receipts/proxy-both-r3.json.gz": "a5a4612610cbfe715de4030219c783f3d539e03ad470ff410ad3662f3bc7c56b",
+  "results/protocol/receipts/proxy-both-r4.json.gz": "b9562ed780d290f1255a8ce9446727d0e29f4c5b6cb931d13089776a98c7468c",
+  "results/protocol/receipts/proxy-z1-r1.json.gz": "d0cde6f3e069c95c4a6ceeb950c6e960838fd75617235a41deeeed177f8649cb",
+  "results/protocol/receipts/proxy-z1-r2.json.gz": "7fc24de6e0d372986bc76bc4ecc712c1f48a5b8f80ee16466d3a392b923bd5e4",
+  "results/protocol/receipts/proxy-z1-r3.json.gz": "5dd9a6752a050b6693c58817ec4fc884c07340b4dce041c45eed4d0b7cf03ad4",
+  "results/protocol/receipts/proxy-z1-r4.json.gz": "bc862dc201b246842640451145fb3703487d3d617a0f5a81ed2ac95505768751"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "membership: 16 expected cells, no extras",
+   "ok": true,
+   "detail": "16 of 16 present, extras []"
+  },
+  {
+   "name": "membership: one receipt per cell",
+   "ok": true,
+   "detail": "16 of 16 receipts"
+  },
+  {
+   "name": "identity proxy-z1-r1",
+   "ok": true,
+   "detail": "proxy=True adjustment=z1 name=bern_proxy_z1"
+  },
+  {
+   "name": "splits proxy-z1-r1",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-z1-r1",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.052350953221321106, cell rmse 0.052350953221321106"
+  },
+  {
+   "name": "identity proxy-both-r1",
+   "ok": true,
+   "detail": "proxy=True adjustment=both name=bern_proxy_both"
+  },
+  {
+   "name": "splits proxy-both-r1",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-both-r1",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.05352313071489334, cell rmse 0.05352313071489334"
+  },
+  {
+   "name": "identity noproxy-z1-r1",
+   "ok": true,
+   "detail": "proxy=False adjustment=z1 name=bern_noproxy_z1"
+  },
+  {
+   "name": "splits noproxy-z1-r1",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-z1-r1",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.07227787375450134, cell rmse 0.07227787375450134"
+  },
+  {
+   "name": "identity noproxy-both-r1",
+   "ok": true,
+   "detail": "proxy=False adjustment=both name=bern_noproxy_both"
+  },
+  {
+   "name": "splits noproxy-both-r1",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-both-r1",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.06033233553171158, cell rmse 0.06033233553171158"
+  },
+  {
+   "name": "identity proxy-z1-r2",
+   "ok": true,
+   "detail": "proxy=True adjustment=z1 name=bern_proxy_z1"
+  },
+  {
+   "name": "splits proxy-z1-r2",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-z1-r2",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.13125884532928467, cell rmse 0.13125884532928467"
+  },
+  {
+   "name": "identity proxy-both-r2",
+   "ok": true,
+   "detail": "proxy=True adjustment=both name=bern_proxy_both"
+  },
+  {
+   "name": "splits proxy-both-r2",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-both-r2",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.0709422156214714, cell rmse 0.0709422156214714"
+  },
+  {
+   "name": "identity noproxy-z1-r2",
+   "ok": true,
+   "detail": "proxy=False adjustment=z1 name=bern_noproxy_z1"
+  },
+  {
+   "name": "splits noproxy-z1-r2",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-z1-r2",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.14265097677707672, cell rmse 0.14265097677707672"
+  },
+  {
+   "name": "identity noproxy-both-r2",
+   "ok": true,
+   "detail": "proxy=False adjustment=both name=bern_noproxy_both"
+  },
+  {
+   "name": "splits noproxy-both-r2",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-both-r2",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.08335881680250168, cell rmse 0.08335881680250168"
+  },
+  {
+   "name": "identity proxy-z1-r3",
+   "ok": true,
+   "detail": "proxy=True adjustment=z1 name=bern_proxy_z1"
+  },
+  {
+   "name": "splits proxy-z1-r3",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-z1-r3",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.052615486085414886, cell rmse 0.052615486085414886"
+  },
+  {
+   "name": "identity proxy-both-r3",
+   "ok": true,
+   "detail": "proxy=True adjustment=both name=bern_proxy_both"
+  },
+  {
+   "name": "splits proxy-both-r3",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-both-r3",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.06818966567516327, cell rmse 0.06818966567516327"
+  },
+  {
+   "name": "identity noproxy-z1-r3",
+   "ok": true,
+   "detail": "proxy=False adjustment=z1 name=bern_noproxy_z1"
+  },
+  {
+   "name": "splits noproxy-z1-r3",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-z1-r3",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.06061889976263046, cell rmse 0.06061889976263046"
+  },
+  {
+   "name": "identity noproxy-both-r3",
+   "ok": true,
+   "detail": "proxy=False adjustment=both name=bern_noproxy_both"
+  },
+  {
+   "name": "splits noproxy-both-r3",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-both-r3",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.045587942004203796, cell rmse 0.045587942004203796"
+  },
+  {
+   "name": "identity proxy-z1-r4",
+   "ok": true,
+   "detail": "proxy=True adjustment=z1 name=bern_proxy_z1"
+  },
+  {
+   "name": "splits proxy-z1-r4",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-z1-r4",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.07643608003854752, cell rmse 0.07643608003854752"
+  },
+  {
+   "name": "identity proxy-both-r4",
+   "ok": true,
+   "detail": "proxy=True adjustment=both name=bern_proxy_both"
+  },
+  {
+   "name": "splits proxy-both-r4",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt proxy-both-r4",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.07190865278244019, cell rmse 0.07190865278244019"
+  },
+  {
+   "name": "identity noproxy-z1-r4",
+   "ok": true,
+   "detail": "proxy=False adjustment=z1 name=bern_noproxy_z1"
+  },
+  {
+   "name": "splits noproxy-z1-r4",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-z1-r4",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.07291421294212341, cell rmse 0.07291421294212341"
+  },
+  {
+   "name": "identity noproxy-both-r4",
+   "ok": true,
+   "detail": "proxy=False adjustment=both name=bern_noproxy_both"
+  },
+  {
+   "name": "splits noproxy-both-r4",
+   "ok": true,
+   "detail": "2000/200/1000, 1000 obs, 100 epochs, offline"
+  },
+  {
+   "name": "receipt noproxy-both-r4",
+   "ok": true,
+   "detail": "returncode 0, receipt rmse 0.12167289108037949, cell rmse 0.12167289108037949"
+  },
+  {
+   "name": "analysis.cells proxy/z1 equals cell files in replicate order",
+   "ok": true,
+   "detail": "stored [0.052350953221321106, 0.13125884532928467, 0.052615486085414886, 0.07643608003854752]"
+  },
+  {
+   "name": "analysis.cells proxy/both equals cell files in replicate order",
+   "ok": true,
+   "detail": "stored [0.05352313071489334, 0.0709422156214714, 0.06818966567516327, 0.07190865278244019]"
+  },
+  {
+   "name": "analysis.cells noproxy/z1 equals cell files in replicate order",
+   "ok": true,
+   "detail": "stored [0.07227787375450134, 0.14265097677707672, 0.06061889976263046, 0.07291421294212341]"
+  },
+  {
+   "name": "analysis.cells noproxy/both equals cell files in replicate order",
+   "ok": true,
+   "detail": "stored [0.06033233553171158, 0.08335881680250168, 0.045587942004203796, 0.12167289108037949]"
+  },
+  {
+   "name": "proxy gap mean, CI and margin recomputed",
+   "ok": true,
+   "detail": "mean 0.012024, ci -0.040936 to 0.064985, 2 of 4 positive"
+  },
+  {
+   "name": "noproxy gap mean, CI and margin recomputed",
+   "ok": true,
+   "detail": "mean 0.009377, ci -0.061238 to 0.079993, 3 of 4 positive"
+  },
+  {
+   "name": "contrast C recomputed",
+   "ok": true,
+   "detail": "C 0.002647, ci -0.054873 to 0.060167"
+  },
+  {
+   "name": "label category matches PROTOCOL.md rule",
+   "ok": true,
+   "detail": "stored 'inconclusive: proxy gap not resolved from zero', recomputed category 'inconclusive'"
+  },
+  {
+   "name": "replicate counts",
+   "ok": true,
+   "detail": "4 per cell"
+  },
+  {
+   "name": "seal hashes unchanged",
+   "ok": true,
+   "detail": "8 of 8 sealed files match"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap replicates 1 and 2 of proxy {Z1} in analysis.json",
+   "rejected": true
+  },
+  {
+   "name": "score change: proxy {Z1, Z2} r3 RMSE lowered by 0.01 in the cell file",
+   "rejected": true
+  },
+  {
+   "name": "score change: contrast mean raised by 0.001 in analysis.json",
+   "rejected": true
+  },
+  {
+   "name": "membership: drop noproxy {Z1} r4",
+   "rejected": true
+  },
+  {
+   "name": "membership: swap proxy and noproxy {Z1} r4 files",
+   "rejected": true
+  },
+  {
+   "name": "label flip: inconclusive to supported",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.002646930515766144,
+  "contrast_ci95": [
+   -0.05487296389285091,
+   0.060166824924383196
+  ],
+  "proxy_gap_mean": 0.012024424970149994,
+  "noproxy_gap_mean": 0.00937749445438385,
+  "positive_pairs": {
+   "proxy": 2,
+   "noproxy": 3
+  },
+  "category": "inconclusive"
+ }
+}

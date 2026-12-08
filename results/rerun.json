@@ -1,0 +1,83 @@
+{
+ "label": "clean rerun",
+ "scope": "partial: 2 of 16 cells",
+ "environment": "same locked private/venv (no rebuild), PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, empty HOME and cache dirs, fresh work dirs",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/rerun_two_cells.py"
+ ],
+ "cells_rerun": [
+  "proxy-both-r1",
+  "noproxy-z1-r1"
+ ],
+ "cells": [
+  {
+   "cell": "proxy-both-r1",
+   "returncode": 0,
+   "original_rmse": 0.05352313071489334,
+   "rerun_rmse": 0.05878056213259697,
+   "abs_diff": 0.0052574314177036285,
+   "original_replicate_range": [
+    0.05352313071489334,
+    0.07190865278244019
+   ],
+   "original_epochs_run": 100,
+   "rerun_epochs_run": 100,
+   "config_fields_differing_apart_from_paths": [],
+   "seconds": 178.844
+  },
+  {
+   "cell": "noproxy-z1-r1",
+   "returncode": 0,
+   "original_rmse": 0.07227787375450134,
+   "rerun_rmse": 0.08260314911603928,
+   "abs_diff": 0.010325275361537933,
+   "original_replicate_range": [
+    0.06061889976263046,
+    0.14265097677707672
+   ],
+   "original_epochs_run": 100,
+   "rerun_epochs_run": 100,
+   "config_fields_differing_apart_from_paths": [],
+   "seconds": 187.902
+  }
+ ],
+ "compared": [
+  "returncode",
+  "config (excluding save_dir, checkpoint_dir)",
+  "epochs_run",
+  "test_metrics[0].test/simulated/rmse"
+ ],
+ "excluded_fields": [
+  "timings",
+  "paths"
+ ],
+ "tolerances": {
+  "returncode": "exact 0",
+  "config": "exact",
+  "epochs_run": "exact",
+  "test_metrics[0].test/simulated/rmse": "within the min to max of the 4 original replicates of the same prior and set (runs are unseeded; per-cell rule set by the rerunner, not in PROTOCOL.md)"
+ },
+ "protocol_rule_applied": false,
+ "protocol_rule_note": "PROTOCOL.md Rerun tolerance (same label; C within max(0.006, original C half-width)) needs all 16 cells and was not evaluated",
+ "unrun": {
+  "cells": [
+   "proxy-z1-r1",
+   "noproxy-both-r1",
+   "proxy-z1-r2",
+   "proxy-both-r2",
+   "noproxy-z1-r2",
+   "noproxy-both-r2",
+   "proxy-z1-r3",
+   "proxy-both-r3",
+   "noproxy-z1-r3",
+   "noproxy-both-r3",
+   "proxy-z1-r4",
+   "proxy-both-r4",
+   "noproxy-z1-r4",
+   "noproxy-both-r4"
+  ],
+  "command": "cd ../../toolkit && python3 -m prt heavy -- python3 ./scripts/rerun_protocol.py"
+ },
+ "matched": true,
+ "differences": []
+}

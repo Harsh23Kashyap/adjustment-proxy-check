@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/proxy-check-pair-proxy-1.json"
+exit 0
+export check PASS
+

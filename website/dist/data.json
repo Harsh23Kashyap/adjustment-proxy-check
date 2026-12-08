@@ -1,0 +1,344 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Across 16 of 16 training runs (4 replicates of 4 cells), the test of whether Z2's benefit comes from proxying U was inconclusive.",
+   "display_values": [
+    "16",
+    "4"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Under the paper's Bernoulli prior, RMSE({Z1}) minus RMSE({Z1, Z2}) averaged 0.0120, with a 95% interval of -0.0409 to 0.0650 over 4 replicate pairs; 2 of 4 pairs were positive.",
+   "display_values": [
+    "0.0120",
+    "95",
+    "-0.0409",
+    "0.0650",
+    "4",
+    "2"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "With the U to Z2 link removed, the same gap averaged 0.0094, with a 95% interval of -0.0612 to 0.0800 over 4 pairs; 3 of 4 pairs were positive.",
+   "display_values": [
+    "0.0094",
+    "95",
+    "-0.0612",
+    "0.0800",
+    "4",
+    "3"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The contrast between the two gaps averaged 0.0026, with a 95% interval of -0.0549 to 0.0602.",
+   "display_values": [
+    "0.0026",
+    "95",
+    "-0.0549",
+    "0.0602"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Interval half-widths of 0.053 to 0.071 were about 9 to 12 times the planned 0.006 floor, driven by training variance between unseeded runs.",
+   "display_values": [
+    "0.053",
+    "0.071",
+    "9",
+    "12",
+    "0.006"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The four {Z1} runs under the paper's prior gave RMSE 0.0524, 0.1313, 0.0526 and 0.0764.",
+   "display_values": [
+    "0.0524",
+    "0.1313",
+    "0.0526",
+    "0.0764"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The paper reports a Bernoulli gap of 0.0018 (0.0443 for {Z1}, 0.0425 for {Z1, Z2}).",
+   "display_values": [
+    "0.0018",
+    "0.0443",
+    "0.0425"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A separate validator passed 60 of 60 checks and rejected 6 of 6 planted corruptions.",
+   "display_values": [
+    "60",
+    "6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A partial clean rerun of 2 of 16 cells gave RMSE 0.0588 (first 0.0535) and 0.0826 (first 0.0723), both inside the range of the original 4 replicates; the protocol's 16-cell rerun rule was not evaluated.",
+   "display_values": [
+    "2",
+    "16",
+    "0.0588",
+    "0.0535",
+    "0.0826",
+    "0.0723",
+    "4"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Runs used 100 epochs and offline data with 2000 training, 200 validation and 1000 test tasks, against the paper's 500 epochs with online data.",
+   "display_values": [
+    "100",
+    "2000",
+    "200",
+    "1000",
+    "500"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "A 20-epoch baseline slice gave RMSE 0.0930 to 0.1455 with the paper's ordering reversed, a spread about 29 times the paper's gap.",
+   "display_values": [
+    "20",
+    "0.0930",
+    "0.1455",
+    "29"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The other 14 of 16 rerun cells, the RandomMLP prior and a cohort large enough to resolve a 4% gap are unrun.",
+   "display_values": [
+    "14",
+    "16",
+    "4"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Per-run test RMSE, replicates 1 to 4: proxy prior {Z1} 0.0524, 0.1313, 0.0526, 0.0764; proxy prior {Z1, Z2} 0.0535, 0.0709, 0.0682, 0.0719; no-proxy prior {Z1} 0.0723, 0.1427, 0.0606, 0.0729; no-proxy prior {Z1, Z2} 0.0603, 0.0834, 0.0456, 0.1217.",
+   "display_values": [
+    "0.0524",
+    "0.1313",
+    "0.0526",
+    "0.0764",
+    "0.0535",
+    "0.0709",
+    "0.0682",
+    "0.0719",
+    "0.0723",
+    "0.1427",
+    "0.0606",
+    "0.0729",
+    "0.0603",
+    "0.0834",
+    "0.0456",
+    "0.1217",
+    "1",
+    "4"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Per-pair gaps, RMSE({Z1}) minus RMSE({Z1, Z2}), pairs 1 to 4: proxy prior -0.0012, 0.0603, -0.0156, 0.0045; no-proxy prior 0.0119, 0.0593, 0.0150, -0.0488.",
+   "display_values": [
+    "-0.0012",
+    "0.0603",
+    "-0.0156",
+    "0.0045",
+    "0.0119",
+    "0.0593",
+    "0.0150",
+    "-0.0488",
+    "1",
+    "4"
+   ]
+  }
+ ],
+ "label": "inconclusive: proxy gap not resolved from zero",
+ "paper": {
+  "gap": "0.0018",
+  "z1": "0.0443",
+  "both": "0.0425"
+ },
+ "priors": {
+  "proxy": {
+   "mean": "0.0120",
+   "ci95": [
+    "-0.0409",
+    "0.0650"
+   ],
+   "positive": "2",
+   "pairs": [
+    {
+     "pair": 1,
+     "z1": {
+      "run": "proxy-z1-r1",
+      "rmse": "0.0524",
+      "receipt_sha256": "d0cde6f3e069c95c4a6ceeb950c6e960838fd75617235a41deeeed177f8649cb"
+     },
+     "both": {
+      "run": "proxy-both-r1",
+      "rmse": "0.0535",
+      "receipt_sha256": "b947ef2ab0ae3e59fafff4779d096b3e24c89694f91a1c4a028eab5015141211"
+     },
+     "gap": "-0.0012"
+    },
+    {
+     "pair": 2,
+     "z1": {
+      "run": "proxy-z1-r2",
+      "rmse": "0.1313",
+      "receipt_sha256": "7fc24de6e0d372986bc76bc4ecc712c1f48a5b8f80ee16466d3a392b923bd5e4"
+     },
+     "both": {
+      "run": "proxy-both-r2",
+      "rmse": "0.0709",
+      "receipt_sha256": "728f3769641d11973a70fc76cdc71d6bdbcfc4f733ba400d81357307154c59d9"
+     },
+     "gap": "0.0603"
+    },
+    {
+     "pair": 3,
+     "z1": {
+      "run": "proxy-z1-r3",
+      "rmse": "0.0526",
+      "receipt_sha256": "5dd9a6752a050b6693c58817ec4fc884c07340b4dce041c45eed4d0b7cf03ad4"
+     },
+     "both": {
+      "run": "proxy-both-r3",
+      "rmse": "0.0682",
+      "receipt_sha256": "a5a4612610cbfe715de4030219c783f3d539e03ad470ff410ad3662f3bc7c56b"
+     },
+     "gap": "-0.0156"
+    },
+    {
+     "pair": 4,
+     "z1": {
+      "run": "proxy-z1-r4",
+      "rmse": "0.0764",
+      "receipt_sha256": "bc862dc201b246842640451145fb3703487d3d617a0f5a81ed2ac95505768751"
+     },
+     "both": {
+      "run": "proxy-both-r4",
+      "rmse": "0.0719",
+      "receipt_sha256": "b9562ed780d290f1255a8ce9446727d0e29f4c5b6cb931d13089776a98c7468c"
+     },
+     "gap": "0.0045"
+    }
+   ],
+   "claim_ids": [
+    "C2",
+    "C13",
+    "C14"
+   ]
+  },
+  "noproxy": {
+   "mean": "0.0094",
+   "ci95": [
+    "-0.0612",
+    "0.0800"
+   ],
+   "positive": "3",
+   "pairs": [
+    {
+     "pair": 1,
+     "z1": {
+      "run": "noproxy-z1-r1",
+      "rmse": "0.0723",
+      "receipt_sha256": "e7b17ec6d47014ac3d0a2845f9aec7785792be0474ce2b6676c87e892c9dd9e1"
+     },
+     "both": {
+      "run": "noproxy-both-r1",
+      "rmse": "0.0603",
+      "receipt_sha256": "bd7316cbd48333803300edcf7698839266d6153280fea1e5f5285fcca459c18b"
+     },
+     "gap": "0.0119"
+    },
+    {
+     "pair": 2,
+     "z1": {
+      "run": "noproxy-z1-r2",
+      "rmse": "0.1427",
+      "receipt_sha256": "91a8277766c03ce50998d1b75ae68c0a9436f37ac4965316a8d0db5793634c60"
+     },
+     "both": {
+      "run": "noproxy-both-r2",
+      "rmse": "0.0834",
+      "receipt_sha256": "1f110b0830fa0e51a3bb93e39f0aa69c582c653c43b3f725ebba14b5fbd64d9d"
+     },
+     "gap": "0.0593"
+    },
+    {
+     "pair": 3,
+     "z1": {
+      "run": "noproxy-z1-r3",
+      "rmse": "0.0606",
+      "receipt_sha256": "b1c7d4e06319140af0d9a4741ff595ec2c4f5fa14bdd5ad560fb83fb2c8eb8d6"
+     },
+     "both": {
+      "run": "noproxy-both-r3",
+      "rmse": "0.0456",
+      "receipt_sha256": "dac5991307a43efa92db270568490b5177c2740b674c5b05e6618cbf163bbf2b"
+     },
+     "gap": "0.0150"
+    },
+    {
+     "pair": 4,
+     "z1": {
+      "run": "noproxy-z1-r4",
+      "rmse": "0.0729",
+      "receipt_sha256": "e0810a547c8c3b4bc67f8a4876da64dd46061758cadd6f723131043be4b68013"
+     },
+     "both": {
+      "run": "noproxy-both-r4",
+      "rmse": "0.1217",
+      "receipt_sha256": "bc14e19d80ea191b0381d9d9f0ebbdea6d23e0009efd3ddc844c36d0bbda84e6"
+     },
+     "gap": "-0.0488"
+    }
+   ],
+   "claim_ids": [
+    "C3",
+    "C13",
+    "C14"
+   ]
+  }
+ },
+ "contrast": {
+  "mean": "0.0026",
+  "ci95": [
+   "-0.0549",
+   "0.0602"
+  ]
+ },
+ "rerun": {
+  "cells": [
+   {
+    "run": "proxy-both-r1",
+    "first": "0.0535",
+    "rerun": "0.0588"
+   },
+   {
+    "run": "noproxy-z1-r1",
+    "first": "0.0723",
+    "rerun": "0.0826"
+   }
+  ],
+  "matched": true,
+  "scope": "partial: 2 of 16 cells"
+ },
+ "analysis_sha256": "89a47aec18115687d52ab6e7ac805f4f3124638065c6bcb8cd062a475cd9d4df",
+ "data_sha256": "44a650be06be470a61a8dd755abba38dceea8877dc326a58623dc5fb14553b54"
+}

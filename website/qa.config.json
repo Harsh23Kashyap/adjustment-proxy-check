@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["proxycheck-prefs"],
+  "steps": [
+    {"name": "choose the no-proxy prior", "actions": [{"click": "[data-prior=noproxy]"}], "expect": [{"text": ["#ev-gap", "0.0119"]}]},
+    {"name": "choose pair 4", "actions": [{"click": "[data-pair='4']"}], "expect": [{"text": ["#ev-gap", "-0.0488"]}, {"text": ["#ev-dir", "opposite to the paper"]}]},
+    {"name": "compare with the paper's prior", "actions": [{"click": "#compare"}], "expect": [{"visible": "#case-compare"}]},
+    {"name": "open methods and limits", "actions": [{"click": ".more details:nth-of-type(3) summary"}], "expect": [{"visible": ".more details:nth-of-type(3) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "#compare"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}
