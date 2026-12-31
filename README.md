@@ -1,5 +1,7 @@
 # Does Z2 help because it proxies U? A small test of Computational Identifiability
 
+[Open the interactive study](https://harsh23kashyap.github.io/adjustment-proxy-check/)
+
 An independent study of Computational Identifiability (Bynum, Ranganath and Cho, arXiv 2606.19361v1). It reruns the paper's Bernoulli adjustment-set comparison (Table 1) at laptop scale and adds a no-proxy control.
 
 ## Question

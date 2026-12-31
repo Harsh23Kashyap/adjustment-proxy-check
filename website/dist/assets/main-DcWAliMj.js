@@ -34,7 +34,7 @@
     <tbody>${["proxy","noproxy"].map(r=>{const n=t.priors[r];return`<tr><th scope="row">${w[r]}</th>${n.pairs.map(s=>`<td class="num">${s.gap}</td>`).join("")}<td class="num">${n.mean}</td><td class="num">${n.ci95[0]} to ${n.ci95[1]}</td></tr>`}).join("")}</tbody></table></div>`}function A(t){const e=t,r=e.priors.proxy,n=e.priors.noproxy,s=r.pairs[0];u.innerHTML=`
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
-      <h1 id="q">Does Z2 lower the error because it stands in for the hidden U?</h1>
+      <h1 id="q">Does a second covariate help when a confounder is hidden?</h1>
       <p>In the paper's adjustment set experiment with its Bernoulli prior, an amortized effect estimator reached RMSE ${e.paper.z1} when given {Z1} and ${e.paper.both} when given {Z1, Z2}, a gap of ${e.paper.gap} (Table 1). In the causal diagram Z2 is a child of the unobserved U, which is also a parent of the outcome Y.</p>
       <p class="finding"><span class="tag">Our answer: inconclusive</span> Across ${Z(e,"C1",0)} of ${Z(e,"C1",0)} runs (${Z(e,"C1",1)} replicates of ${Z(e,"C1",1)} cells), the gap under the paper's prior averaged ${r.mean}, 95% interval ${r.ci95[0]} to ${r.ci95[1]}, with ${r.positive} of 4 pairs positive.</p>
       <p>Control with the U to Z2 link removed: ${n.mean}, interval ${n.ci95[0]} to ${n.ci95[1]}, ${n.positive} of 4 positive. The difference between the two gaps was ${e.contrast.mean} (${e.contrast.ci95[0]} to ${e.contrast.ci95[1]}), so the run neither supports nor rules out the proxy explanation.</p>

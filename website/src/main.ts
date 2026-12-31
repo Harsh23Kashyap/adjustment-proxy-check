@@ -107,7 +107,7 @@ function render(raw: StudyData): void {
   app.innerHTML = `
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
-      <h1 id="q">Does Z2 lower the error because it stands in for the hidden U?</h1>
+      <h1 id="q">Does a second covariate help when a confounder is hidden?</h1>
       <p>In the paper's adjustment set experiment with its Bernoulli prior, an amortized effect estimator reached RMSE ${d.paper.z1} when given {Z1} and ${d.paper.both} when given {Z1, Z2}, a gap of ${d.paper.gap} (Table 1). In the causal diagram Z2 is a child of the unobserved U, which is also a parent of the outcome Y.</p>
       <p class="finding"><span class="tag">Our answer: inconclusive</span> Across ${dv(d, "C1", 0)} of ${dv(d, "C1", 0)} runs (${dv(d, "C1", 1)} replicates of ${dv(d, "C1", 1)} cells), the gap under the paper's prior averaged ${P.mean}, 95% interval ${P.ci95[0]} to ${P.ci95[1]}, with ${P.positive} of 4 pairs positive.</p>
       <p>Control with the U to Z2 link removed: ${N.mean}, interval ${N.ci95[0]} to ${N.ci95[1]}, ${N.positive} of 4 positive. The difference between the two gaps was ${d.contrast.mean} (${d.contrast.ci95[0]} to ${d.contrast.ci95[1]}), so the run neither supports nor rules out the proxy explanation.</p>
