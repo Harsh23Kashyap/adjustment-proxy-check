@@ -108,10 +108,13 @@ function render(raw: StudyData): void {
   <section class="lead" aria-labelledby="q">
     <div class="lead-text">
       <h1 id="q">Does a second covariate help when a confounder is hidden?</h1>
-      <p>In the paper's adjustment set experiment with its Bernoulli prior, an amortized effect estimator reached RMSE ${d.paper.z1} when given {Z1} and ${d.paper.both} when given {Z1, Z2}, a gap of ${d.paper.gap} (Table 1). In the causal diagram Z2 is a child of the unobserved U, which is also a parent of the outcome Y.</p>
-      <p class="finding"><span class="tag">Our answer: inconclusive</span> Across ${dv(d, "C1", 0)} of ${dv(d, "C1", 0)} runs (${dv(d, "C1", 1)} replicates of ${dv(d, "C1", 1)} cells), the gap under the paper's prior averaged ${P.mean}, 95% interval ${P.ci95[0]} to ${P.ci95[1]}, with ${P.positive} of 4 pairs positive.</p>
-      <p>Control with the U to Z2 link removed: ${N.mean}, interval ${N.ci95[0]} to ${N.ci95[1]}, ${N.positive} of 4 positive. The difference between the two gaps was ${d.contrast.mean} (${d.contrast.ci95[0]} to ${d.contrast.ci95[1]}), so the run neither supports nor rules out the proxy explanation.</p>
-      <p><a class="action" href="#bench">Open the pair bench</a></p>
+      <p class="finding">Adding the second covariate reduced average error by ${P.mean} when it was a proxy and by ${N.mean} when it was not. Across four matched replicates, the difference between those reductions was inconclusive.</p>
+      <p><a class="action" href="#bench">Compare saved proxy and control runs</a></p>
+      <details>
+        <summary>See the intervals and the paper’s comparison</summary>
+        <p>The contrast was ${d.contrast.mean} (95% interval ${d.contrast.ci95[0]} to ${d.contrast.ci95[1]}). The separate intervals were ${P.ci95[0]} to ${P.ci95[1]} with the proxy and ${N.ci95[0]} to ${N.ci95[1]} without it.</p>
+        <p>In the paper’s Bernoulli-prior experiment, RMSE was ${d.paper.z1} with Z1 alone and ${d.paper.both} with both covariates.</p>
+      </details>
     </div>
     ${caseCard(d, "proxy", saved, `Saved case: pair 1 under the paper's prior`)}
   </section>
